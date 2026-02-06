@@ -1,0 +1,25 @@
+# Live-build generated directories
+chroot/
+binary/
+.build/
+cache/
+
+# Generated images and build artifacts
+*.iso
+*.img
+*.hybrid.iso
+*.tar.gz
+*.tar
+*.log
+*.list
+*.packages
+*.contents
+
+# Temporary and editor files
+*~
+*.swp
+*.bak
+.DS_Store
+.vscode/
+.idea/
+*.AppImage

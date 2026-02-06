@@ -1,0 +1,9 @@
+# /etc/pam.d/greetd
+auth    required        pam_permit.so
+account required        pam_permit.so
+session required        pam_permit.so
+session optional        pam_keyinit.so force revoke
+session required        pam_limits.so
+session required        pam_env.so
+session required        pam_loginuid.so
+@include common-session

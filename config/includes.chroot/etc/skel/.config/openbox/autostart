@@ -1,0 +1,9 @@
+# Disable screensaver and power management
+xset s off
+xset -dpms
+xset s noblank
+
+# Start the application
+if [ "$USER" = "kiosk" ]; then
+    /usr/local/bin/run-appimage &
+fi

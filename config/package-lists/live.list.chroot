@@ -1,0 +1,29 @@
+live-boot
+live-config
+live-config-systemd
+systemd-sysv
+
+# Base
+systemd
+sudo
+dbus
+ca-certificates
+
+# Grafica
+xserver-xorg-core
+xserver-xorg
+xinit
+openbox
+x11-xserver-utils
+dbus-x11
+xterm
+
+# Login
+greetd
+
+# Debug minimo
+vim
+less
+
+# AppImage
+fuse3

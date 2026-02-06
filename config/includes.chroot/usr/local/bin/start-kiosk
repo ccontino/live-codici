@@ -1,0 +1,9 @@
+#!/bin/bash
+
+# blocca switch VT
+echo 0 > /sys/module/kernel/parameters/sysrq
+
+# avvia ydotool
+ydotoold &
+
+exec startx

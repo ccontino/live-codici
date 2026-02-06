@@ -1,0 +1,7 @@
+#!/bin/bash
+
+while read -r line; do
+  if echo "$line" | grep -q "KEY_K"; then
+    pkill cage
+  fi
+done < <(libinput debug-events)

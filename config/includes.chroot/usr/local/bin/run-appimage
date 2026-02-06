@@ -1,0 +1,11 @@
+#!/bin/bash
+
+APP="/opt/kiosk/CODICI.AppImage"
+
+chmod +x "$APP"
+
+exec "$APP" \
+  --kiosk \
+  --noerrdialogs \
+  --disable-session-crashed-bubble \
+  --disable-infobars

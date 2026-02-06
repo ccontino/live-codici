@@ -1,0 +1,9 @@
+#!/bin/bash
+set -e
+
+useradd -m -s /bin/bash kiosk
+useradd -m -s /bin/bash -G sudo admin
+echo "admin:SUPERPASSWORD" | chpasswd
+# Ensure kiosk has no password (for auto-login if needed, though greetd handles it)
+passwd -d kiosk
+

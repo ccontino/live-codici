@@ -1,0 +1,11 @@
+#!/bin/bash
+set -e
+
+if [ "$USER" = "kiosk" ]; then
+    exec /usr/local/bin/start-kiosk
+elif [ "$USER" = "admin" ]; then
+    exec startx
+else
+    echo "Unknown user session"
+    exit 1
+fi

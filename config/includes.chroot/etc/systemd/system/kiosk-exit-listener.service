@@ -1,0 +1,10 @@
+[Unit]
+Description=Kiosk Exit Listener
+After=systemd-user-sessions.service
+
+[Service]
+ExecStart=/usr/local/bin/kiosk-exit-listener
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
